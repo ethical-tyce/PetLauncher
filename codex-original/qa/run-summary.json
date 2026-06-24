@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "run_dir": "C:\\Users\\adenl\\Documents\\Personal projects\\Wapi\\output\\hatch-pet\\codex-original",
+  "spritesheet": "C:\\Users\\adenl\\Documents\\Personal projects\\Wapi\\output\\hatch-pet\\codex-original\\final\\spritesheet.webp",
+  "validation": "C:\\Users\\adenl\\Documents\\Personal projects\\Wapi\\output\\hatch-pet\\codex-original\\final\\validation.json",
+  "contact_sheet": "C:\\Users\\adenl\\Documents\\Personal projects\\Wapi\\output\\hatch-pet\\codex-original\\qa\\contact-sheet.png",
+  "review": "C:\\Users\\adenl\\Documents\\Personal projects\\Wapi\\output\\hatch-pet\\codex-original\\qa\\review.json",
+  "package": "C:\\Users\\adenl\\.codex\\pets\\codex-original"
+}

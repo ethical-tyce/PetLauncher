@@ -1,0 +1,6 @@
+{
+  "id": "codex-original",
+  "displayName": "Codex Original",
+  "description": "The original built-in Codex pet, packaged as a custom pet.",
+  "spritesheetPath": "spritesheet.webp"
+}
